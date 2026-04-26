@@ -1,0 +1,4 @@
+=== RUN   TestEndToEndExporterServesStaleDataAfterFailure
+--- PASS: TestEndToEndExporterServesStaleDataAfterFailure (0.32s)
+PASS
+ok  	github.com/kexi/coding-plan-exporter/cmd/codingplan-exporter	0.331s

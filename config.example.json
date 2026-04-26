@@ -1,0 +1,28 @@
+{
+	"listen_address": ":9108",
+	"poll_interval_seconds": 15,
+	"metrics_basic_auth": {
+		"username": "prometheus",
+		"password": "change-me"
+	},
+	"accounts": [
+		{
+			"name": "kimi-main",
+			"provider": "kimi",
+			"api_key": "sk-...",
+			"base_url": "https://api.kimi.com"
+		},
+		{
+			"name": "glm-main",
+			"provider": "glm",
+			"api_key": "sk-...",
+			"base_url": "https://api.z.ai"
+		},
+		{
+			"name": "minimax-pro",
+			"provider": "minimax",
+			"api_key": "sk-...",
+			"base_url": "https://www.minimax.com"
+		}
+	]
+}

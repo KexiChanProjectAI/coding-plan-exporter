@@ -1,0 +1,4 @@
+=== RUN   TestEndToEndExporterWithAllProviders
+--- PASS: TestEndToEndExporterWithAllProviders (0.21s)
+PASS
+ok  	github.com/kexi/coding-plan-exporter/cmd/codingplan-exporter	0.222s

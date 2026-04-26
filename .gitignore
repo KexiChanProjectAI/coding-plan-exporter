@@ -1,0 +1,24 @@
+# Binaries
+bin/
+*.exe
+
+# Test artifacts
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config (contains secrets)
+config.json
+
+# Build artifacts
+dist/
